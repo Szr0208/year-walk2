@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101514">
+<title>YEAR WALK：迷失森林的預言之旅</title>
+<style>
+:root{--ink:#d8d3c4;--muted:#9c9b8d;--paper:#c7bda4;--night:#0b1010;--panel:#151d1c;--line:#59615a;--blue:#8ca6aa;--rust:#8a6c52;--gold:#b8a47b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0,#25302d 0,#101716 48%,#080c0c 100%);color:var(--ink);font:16px/1.75 Georgia,"Noto Serif TC",serif;min-height:100vh}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;background-image:repeating-linear-gradient(0deg,transparent 0 3px,#aab4a7 4px,transparent 5px),radial-gradient(#c6c6b0 .5px,transparent .8px);background-size:auto,7px 7px;mix-blend-mode:screen;z-index:5}button,input{font:inherit}button{color:var(--ink);background:#202a27;border:1px solid #65706a;padding:.65rem 1rem;cursor:pointer;transition:.2s}button:hover,button:focus-visible{background:#35433d;border-color:var(--gold);outline:none}button:disabled{opacity:.4;cursor:not-allowed}.eyebrow{font: .72rem/1.5 Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--blue)}h1,h2,h3{font-weight:400;line-height:1.25}h1{font-size:clamp(2.4rem,7vw,5.4rem);letter-spacing:.08em;margin:.3em 0}h2{font-size:clamp(1.6rem,4vw,2.5rem);color:#e4dfd1}h3{font-size:1.35rem;color:#d7c9a8}p{max-width:72ch}.muted{color:var(--muted)}.small{font-size:.88rem}.rule{height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);margin:1.5rem 0}.shell{width:min(1120px,calc(100% - 36px));margin:auto}.topbar{position:sticky;top:0;z-index:10;background:#0b1110eF;border-bottom:1px solid #39423d;backdrop-filter:blur(8px)}.topinner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:62px}.brand{font: .75rem Arial,sans-serif;letter-spacing:.18em;color:#c5c0b1}.nav{display:flex;gap:.3rem;flex-wrap:wrap;justify-content:flex-end}.nav button{font: .78rem Arial,sans-serif;letter-spacing:.06em;padding:.45rem .65rem;background:transparent;border-color:transparent}.nav button.active{border-color:#6c756d;color:var(--gold)}main{padding:2rem 0 5rem}.screen{display:none;animation:appear .5s ease}.screen.active{display:block}@keyframes appear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.hero{min-height:calc(100svh - 90px);display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:3rem 0}.hero-art{position:absolute;inset:0;opacity:.72;background:linear-gradient(180deg,#10191835,#0a0f0f 88%),radial-gradient(ellipse at 50% 58%,#9ca9a12b,transparent 42%),linear-gradient(90deg,transparent 48%,#030606 49%,transparent 50%),repeating-linear-gradient(82deg,transparent 0 70px,#111a18 72px 78px,transparent 81px 130px);filter:contrast(1.2)}.moon{position:absolute;width:clamp(64px,10vw,118px);height:clamp(64px,10vw,118px);border-radius:50%;background:radial-gradient(circle at 35% 35%,#c9cdbf,#89958d 55%,#4c5a54);top:7%;left:auto;right:11%;opacity:.32;box-shadow:0 0 42px #d2d8cb20}.hero-content{position:relative;z-index:1;max-width:800px}.hero p{margin:1.5rem auto;color:#c2c2b7;font-size:1.08rem}.primary{background:#39453f;border-color:#9b9a80;color:#eee8d7;padding:.85rem 1.6rem;letter-spacing:.12em}.hero-foot{margin-top:4rem;color:#818b82;font: .7rem Arial,sans-serif;letter-spacing:.2em}.section-head{display:flex;justify-content:space-between;align-items:end;gap:1rem;border-bottom:1px solid var(--line);padding-bottom:1rem;margin-bottom:1.5rem}.section-head p{margin:0}.panel{background:linear-gradient(145deg,#1a2421ed,#101716ed);border:1px solid #48534b;padding:clamp(1rem,3vw,2rem);box-shadow:0 18px 45px #0005}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.map-wrap{position:relative;min-height:560px;overflow:hidden;border:1px solid #59645b;background:radial-gradient(ellipse at 45% 48%,#314039,#17221e 52%,#0c1312 100%);isolation:isolate}.map-wrap:before,.map-wrap:after{content:"";position:absolute;inset:-20%;pointer-events:none}.map-wrap:before{background:repeating-linear-gradient(65deg,transparent 0 45px,#71807112 47px 49px,transparent 52px 91px),repeating-linear-gradient(-42deg,transparent 0 80px,#a0a68a10 82px 85px,transparent 88px 130px)}.map-wrap:after{background:radial-gradient(ellipse at 55% 55%,transparent 20%,#070c0b99 90%)}.map-label{position:absolute;z-index:1;color:#9aa79a;font-size:.75rem;letter-spacing:.16em;pointer-events:none}.map-path{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.45}.map-pin{position:absolute;z-index:2;transform:translate(-50%,-50%);width:clamp(118px,17vw,170px);min-height:72px;background:#111a17e8;border:1px solid #7b8878;text-align:center;padding:.5rem .4rem;font-size:.83rem;box-shadow:0 5px 20px #0008}.map-pin b{display:block;color:#d6c8a4;font-weight:400}.map-pin small{color:#9eaaa0}.map-pin.done{border-color:#b49d70}.map-pin:before{content:"🧭";display:block;font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-size:1.1rem}.place-detail{margin-top:1rem;min-height:170px;transition:opacity .25s,transform .25s}.place-detail.arrival{animation:arrival .65s ease}.walk-flash{animation:walkFlash .7s ease}@keyframes walkFlash{0%{filter:brightness(.5);transform:translateX(14px)}45%{filter:brightness(1.25);transform:translateX(-4px)}100%{filter:none;transform:none}}.map-wrap.walking:after{animation:walkFog .9s ease}@keyframes walkFog{0%{opacity:.95;transform:translateX(-8%)}100%{opacity:1;transform:translateX(0)}}.footstep{display:inline-block;animation:step .55s ease-in-out infinite alternate}@keyframes step{from{transform:translateY(0)}to{transform:translateY(-5px)}}.evidence-ledger{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}.evidence-ledger ul{margin:.4rem 0;padding-left:1.2rem}.evidence-ledger li{padding:.2rem 0;color:#c8c5b7}.walk-overlay{position:fixed;inset:0;z-index:40;display:grid;place-items:center;background:#070c0bee;color:#e5ddc8;pointer-events:none;opacity:0;transition:opacity .25s}.walk-overlay.show{opacity:1}.walk-overlay .walk-words{font-size:clamp(1.2rem,4vw,2rem);letter-spacing:.18em;text-align:center}.walk-overlay .tracks{font-size:1.5rem;letter-spacing:.7em;margin-top:1rem;color:#b8a47b}@keyframes arrival{0%{opacity:.25;transform:translateY(18px);filter:blur(3px)}65%{opacity:1;transform:translateY(-2px);filter:blur(0)}100%{transform:none}}.journey-step.done{position:relative}.journey-step.done:after{content:"· · ·";display:block;letter-spacing:.25em;color:#b69c68;font-size:.7rem}.mark-found{display:inline-flex;align-items:center;gap:.7rem;margin:.8rem 0;padding:.35rem .8rem;border:1px dashed #8a896f;background:#0c1311;color:#c9bd9b}.mark-found strong{font-size:2rem;font-weight:400;color:#e0d2ac}.clue{display:inline-block;border:1px solid #657265;padding:.2rem .55rem;margin:.2rem;color:#c5b58f;font-size:.8rem}.creature-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.75rem}.creature-card{padding:.8rem .5rem;text-align:center;min-height:175px;background:#121a18;border:1px solid #4b574f}.creature-card .sigil{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-size:2.6rem;display:block;line-height:1.5}.creature-card.locked{filter:grayscale(1);opacity:.55}.creature-card b{display:block;font-weight:400}.creature-detail{margin-top:1.2rem;min-height:290px}.woodcut{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;width:110px;height:110px;float:right;margin:0 0 1rem 1rem;border:1px solid #778174;display:grid;place-items:center;font-size:4rem;color:#aab29f;background:radial-gradient(circle,#48574b,#121a18 70%);text-shadow:0 0 12px #b4c4a144}.tag{display:inline-block;border:1px solid #67756b;padding:.1rem .5rem;font: .68rem Arial,sans-serif;letter-spacing:.13em;color:#b9c1b1}.diary{max-width:760px;margin:auto;background:linear-gradient(135deg,#c8bea4,#a99f87);color:#292920;padding:clamp(1.2rem,5vw,3rem);min-height:390px;box-shadow:inset 0 0 35px #51462d66,0 15px 35px #0008;position:relative;transform-origin:left;transition:transform .25s}.diary.turn{transform:perspective(800px) rotateY(-5deg)}.diary h3{color:#343328;border-bottom:1px solid #756d58;padding-bottom:.6rem}.diary .eyebrow{color:#625f4f}.diary p{color:#37372f}.redact{background:#33352e;color:#33352e;padding:0 .25em;user-select:none}.diary-controls{display:flex;justify-content:space-between;align-items:center;gap:1rem;max-width:760px;margin:1rem auto}.lock-panel{max-width:500px;margin:1.5rem auto;text-align:center}.lock-panel input{background:#0b1110;color:var(--ink);border:1px solid #6b766d;padding:.7rem;width:150px;text-align:center;letter-spacing:.3em}.symbol-slots{display:grid;grid-template-columns:repeat(5,1fr);gap:.5rem;margin:1.5rem 0}.symbol-slot{padding:.6rem .2rem;min-width:0}.symbol-slot strong{display:block;font-size:1.8rem;min-height:2.5rem;color:#d6c59d}.symbol-slot select{width:100%;background:#0d1412;color:var(--ink);border:1px solid #6a756c;padding:.5rem .1rem}.box-scene{max-width:680px;margin:1rem auto;text-align:center}.woodbox{height:160px;width:min(360px,90%);margin:2rem auto;background:linear-gradient(135deg,#59412d,#2a2119 45%,#73563a);border:5px ridge #8b6d48;box-shadow:0 18px 30px #0009;position:relative;display:grid;place-items:center;transition:.9s;transform-style:preserve-3d}.woodbox:before{content:"";position:absolute;inset:12px;border:1px solid #a88b5e}.woodbox:after{content:"🔒";font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-size:2rem}.woodbox.open{transform:rotateX(65deg) translateY(18px);transform-origin:top;opacity:.8}.contents{display:none;text-align:left;grid-template-columns:repeat(3,1fr);gap:.8rem}.contents.show{display:grid;animation:appear .7s}.object{border:1px solid #766e5b;background:#c3b89c;color:#302e26;padding:1rem;min-height:190px;cursor:pointer}.object strong{display:block;font-size:1.3rem;color:#302d23}.object span{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-size:2rem;display:block}.object-view{margin-top:1rem;background:#c3b89c;color:#302e26;padding:1rem;display:none}.object-view.show{display:block}.object-view p{white-space:pre-line}.endings{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.ending{min-height:220px;text-align:left;background:linear-gradient(#202a26,#111816);padding:1.2rem;border:1px solid #566257}.ending h3{margin-top:.2rem}.ending p{font-size:.9rem;color:#aeb3a8}.ending-result{max-width:760px;margin:2rem auto;text-align:center;padding:2rem;border:1px solid #697469;background:radial-gradient(ellipse,#26342e,#0e1513)}.journey-track{display:flex;gap:.45rem;margin:1.1rem 0 1.3rem}.journey-step{flex:1;min-width:0;border-top:3px solid #46534a;padding:.55rem .2rem;color:#758176;font-size:.72rem;text-align:center}.journey-step.done{border-color:#b69c68;color:#e0d1ad}.journey-step.current{border-color:#d5d0b7;color:#f0e8d3;background:linear-gradient(180deg,#b8c1a51a,transparent)}.journey-step b{display:block;font-size:.8rem;font-weight:400}.nav button:disabled{opacity:.35;cursor:not-allowed;border-color:transparent}.locked-screen{max-width:700px;margin:4rem auto;text-align:center;padding:2rem;border:1px solid #687367;background:#111a17}.timeline{display:flex;gap:1rem;flex-wrap:wrap}.timeline div{flex:1;min-width:160px;border-left:2px solid #827b60;padding:.3rem .8rem}.timeline b{display:block;color:#c9b98f}.status{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}.status span{font-size:.75rem;border:1px solid #48544c;padding:.2rem .5rem;color:#aeb7a9}.toast{position:fixed;bottom:1rem;left:50%;transform:translate(-50%,20px);background:#d0c4a6;color:#24261f;padding:.7rem 1rem;z-index:30;opacity:0;pointer-events:none;transition:.3s;max-width:90vw;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}.sound{display:flex;align-items:center;gap:.5rem;font-size:.8rem;color:#9ca69b}.sound button{padding:.35rem .6rem}.fog{position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.11;background:linear-gradient(110deg,transparent,#d4ddd2 48%,transparent 75%);filter:blur(30px);animation:fog 24s ease-in-out infinite alternate}@keyframes fog{from{transform:translateX(-40%)}to{transform:translateX(40%)}}.snow{position:fixed;inset:0;pointer-events:none;z-index:2;opacity:.25;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 80px 100px,#fff,transparent),radial-gradient(2px 2px at 160px 70px,#fff,transparent);background-size:210px 170px;animation:snow 18s linear infinite}@keyframes snow{to{background-position:0 170px}}footer{border-top:1px solid #303a34;padding:1rem 0;color:#6e786f;font: .7rem Arial,sans-serif;letter-spacing:.12em}.hidden{display:none!important}
+@media(max-width:760px){.topinner{align-items:flex-start;flex-direction:column;padding:.7rem 0}.nav{justify-content:flex-start;width:100%}.nav button{font-size:.72rem;padding:.35rem .45rem}.creature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid,.endings{grid-template-columns:1fr}.map-wrap{min-height:570px}.map-pin{width:115px;font-size:.75rem}.contents.show{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.hero{min-height:75svh}.timeline{display:block}.timeline div{margin:.7rem 0}}
+@media(max-width:380px){.shell{width:calc(100% - 22px)}.symbol-slots{gap:.2rem}.symbol-slot select{font-size:.75rem}.map-pin{width:102px;padding:.35rem .2rem}.map-wrap{min-height:600px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Revised exploration gates, first-person scene and floating field journal */
+.map-wrap{min-height:620px;background:radial-gradient(ellipse at 52% 52%,#405047 0,#202d28 38%,#0b1211 82%);}
+.map-wrap:before{opacity:.8;animation:canopyDrift 28s linear infinite}
+@keyframes canopyDrift{0%{transform:translate3d(0,0,0)}50%{transform:translate3d(-2%,1%,0)}100%{transform:translate3d(0,0,0)}}
+.map-pin{transition:filter .35s,opacity .35s,transform .35s,box-shadow .35s;filter:brightness(.62) blur(.35px);border-color:#48534b;background:#0c1412ed}
+.map-pin.done{filter:brightness(1.22);box-shadow:0 0 0 2px #b49d7040,0 0 26px #b49d7040;transform:translate(-50%,-50%) scale(1.04);border-color:#d1bd8d}
+.map-pin.done:before{content:'✧';color:#d9c79b}
+.map-pin.locked-place{display:none!important}
+.map-pin small{display:block}
+#forest-view{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.95}
+.map-pin{z-index:3}
+.map-label{z-index:2}
+.map-wrap:after{z-index:1}
+.first-person-caption{position:absolute;left:1rem;bottom:1rem;z-index:2;padding:.4rem .7rem;background:#07100dcc;border:1px solid #7d8b7944;color:#c2cbb9;font:.68rem Arial,sans-serif;letter-spacing:.16em;pointer-events:none}
+.place-detail{position:relative}
+.float-journal{position:fixed;right:clamp(12px,3vw,28px);bottom:clamp(14px,3vw,28px);z-index:60}
+.journal-toggle{width:58px;height:58px;border-radius:50%;padding:0;background:#18231feF;border:1px solid #b6a47d;color:#e5d8b9;box-shadow:0 8px 30px #0009;font-size:1.35rem}
+.journal-toggle:after{content:'線索';display:block;font: .58rem Arial,sans-serif;letter-spacing:.1em}
+.journal-drawer{position:absolute;right:0;bottom:70px;width:min(360px,calc(100vw - 28px));max-height:min(72vh,650px);overflow:auto;background:#111a18f7;border:1px solid #87917e;box-shadow:0 18px 55px #000b;padding:1rem;opacity:0;visibility:hidden;transform:translateY(12px) scale(.97);transform-origin:bottom right;transition:.25s ease;backdrop-filter:blur(12px)}
+.journal-drawer.open{opacity:1;visibility:visible;transform:none}
+.journal-drawer h3{margin:.2rem 0 .7rem}
+.journal-section{border-top:1px solid #566157;padding:.7rem 0}
+.journal-section ul{padding-left:1.1rem;margin:.3rem 0}
+.journal-section li{margin:.25rem 0;color:#c9c7b8;font-size:.88rem}
+.journal-progress{height:5px;background:#303a33;margin:.4rem 0 .7rem;overflow:hidden}
+.journal-progress span{display:block;height:100%;background:#b7a47b;transition:width .3s}
+.journal-hidden{color:#788278}
+.sound{display:none!important}
+.fate-button{opacity:0;pointer-events:none}
+.endings{gap:1rem}
+.ending{min-height:220px}
+.woodbox{background:linear-gradient(135deg,#60472f,#251b15 45%,#785a3b);box-shadow:0 20px 50px #000b, inset 0 0 24px #c39a5b22}
+@media(max-width:720px){.map-wrap{min-height:600px}.map-pin{width:112px;min-height:64px;font-size:.75rem;padding:.35rem}.map-pin small{font-size:.65rem}.float-journal{right:12px;bottom:12px}.journal-toggle{width:54px;height:54px}.first-person-caption{font-size:.58rem;max-width:65%}.evidence-ledger{grid-template-columns:1fr}}
+
+
+/* One continuous Year Walk: illustrated places, visible first-person travel, compact endings. */
+.map-pin{width:clamp(126px,16vw,160px);min-height:118px;padding:.35rem .4rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.15rem;background:#101815ed}
+.map-pin:before{content:none}
+.map-pin .pin-art{display:block;width:100%;height:66px;overflow:hidden;border:1px solid #657266;background:#18231f}
+.map-pin .pin-art svg{display:block;width:100%;height:100%;object-fit:cover}
+.map-pin b{font-size:.82rem;line-height:1.35}.map-pin small{font-size:.68rem;line-height:1.2}
+.place-detail{min-height:240px;overflow:auto}.place-illustration{float:right;width:min(38%,260px);height:170px;margin:0 0 1rem 1.3rem;border:1px solid #6b766b;background:#101917;box-shadow:0 10px 28px #0008}.place-illustration svg{width:100%;height:100%;display:block}
+.walk-overlay{overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#26352f 0,#101816 48%,#030606 100%);z-index:60}
+.walk-tunnel{position:absolute;inset:0;overflow:hidden;perspective:500px;opacity:.9}
+.walk-tunnel:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 12%,#030606b8 86%),linear-gradient(180deg,#111b18 0%,transparent 45%,#c3cdbb20 100%)}
+.walk-tree{position:absolute;bottom:-12%;width:15vw;height:90vh;background:linear-gradient(90deg,#030706,#17221d 45%,#050908);clip-path:polygon(40% 0,65% 0,100% 100%,0 100%);transform-origin:bottom;filter:drop-shadow(0 0 16px #000)}
+.walk-tree:after{content:"";position:absolute;left:-90%;top:12%;width:280%;height:34%;background:#08100d;clip-path:polygon(42% 100%,50% 0,58% 100%,100% 5%,75% 100%,25% 100%,0 10%)}
+.walk-tree.t1{left:2%;transform:rotate(-5deg) scale(1.2)}.walk-tree.t2{left:22%;width:10vw;height:60vh;opacity:.75}.walk-tree.t3{right:20%;width:11vw;height:66vh;opacity:.8}.walk-tree.t4{right:0;width:17vw;transform:rotate(5deg) scale(1.15)}
+.walk-path{position:absolute;bottom:-8%;left:23%;width:54%;height:78%;background:linear-gradient(180deg,#d2d9cb55,#d2d9cb08);clip-path:polygon(46% 0,54% 0,100% 100%,0 100%);filter:blur(2px)}
+.walk-message{position:relative;z-index:2;margin-top:48vh;text-shadow:0 3px 20px #000;font-size:1.1rem}
+.walk-overlay.moving .walk-tree{animation:walkRush 1.05s cubic-bezier(.2,.7,.3,1) both}.walk-overlay.moving .walk-path{animation:pathRush 1.05s ease-in both}
+@keyframes walkRush{0%{transform:translateY(0) scale(1);filter:blur(0)}100%{transform:translateY(12%) scale(2.15);filter:blur(5px)}}
+@keyframes pathRush{0%{transform:scaleY(.55);opacity:.15}100%{transform:scaleY(1.4);opacity:.65}}
+#diary-text{white-space:pre-line}.ending-canon{margin:1.2rem auto 1.5rem;padding-top:.8rem;border-top:1px solid #566257;max-width:720px}.ending-result{max-width:900px;margin:0 auto;text-align:center}.ending-result h2{margin:1.1rem 0 .7rem}.ending-cg{width:100%;aspect-ratio:15/7;max-height:420px;overflow:hidden;border:1px solid #667168;background:#090f0e;box-shadow:0 18px 45px #0009;position:relative}.ending-cg svg{display:block;width:100%;height:100%}.ending-prose{max-width:720px;margin:0 auto 1.5rem;text-align:left;color:#d2d0c4}.ending-prose p{margin:.8rem auto}.cg-stalker{opacity:.05;transform-origin:center;transition:opacity .15s}.ending-result.jumpscare .cg-stalker{opacity:1;animation:stalkerReveal .48s cubic-bezier(.1,.9,.2,1)}.ending-result.jumpscare .ending-cg{animation:smallJolt .22s 2}.ending-result.jumpscare .cg-enter{box-shadow:0 0 0 3px #a9b4a3,0 0 45px #b8c4b0}
+@keyframes stalkerReveal{0%{opacity:0;transform:scale(.72)}35%{opacity:1;transform:scale(1.12)}100%{opacity:1;transform:scale(1)}}@keyframes smallJolt{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(4px)}}
+.endings{grid-template-columns:repeat(3,minmax(0,1fr))}.ending{min-height:190px}.ending h3{font-size:1.15rem}
+@media(max-width:720px){.map-pin{width:112px;min-height:105px}.map-pin .pin-art{height:54px}.map-pin b{font-size:.74rem}.map-pin small{font-size:.61rem}.place-illustration{width:100%;height:165px;float:none;margin:0 0 1rem}.walk-message{margin-top:55vh}.endings{grid-template-columns:1fr}.ending-cg{aspect-ratio:4/3}}
+
+</style>
+</head>
+<body>
+<div class="fog"></div><div class="snow"></div>
+<header class="topbar"><div class="shell topinner"><div class="brand">ÅRSGÅNG　/　1894—1895</div><nav class="nav" aria-label="主要導覽">
+<button data-go="home" class="active">序章</button><button data-go="map">森林地圖</button><button data-go="bestiary">生物圖鑑</button><button data-go="diary">Theodor 日記</button><button data-go="box" id="nav-box" class="hidden" disabled>木盒</button><button data-go="ending" id="nav-ending" class="hidden" disabled>最後的選擇</button></nav></div></header>
+<main class="shell">
+<section id="home" class="screen active"><div class="hero"><div class="hero-art"></div><div class="moon"></div><div class="hero-content"><div class="eyebrow">A SWEDISH FOLKLORE MYSTERY</div><h1>YEAR WALK</h1><div class="eyebrow">迷失森林的預言之旅</div><p>雪落在磨坊的屋頂。遠處的鐘尚未敲響，而 Daniel Svensson 已經知道，今晚他必須獨自走進森林。</p><p>Stina 曾說，有人向她求婚。她也說，別去 Year Walk——她的表親曾走進那片黑暗，再也沒有回來。</p><p>但 Daniel 想知道她會選擇誰。於是，在 1894 年最後一夜，他帶著一個問題，踏入了雪中。</p><button class="primary" id="begin">開始探索　→</button><div class="hero-foot">孤身前行　／　勿回頭　／　勿相信鐘聲</div></div></div>
+<div class="grid"><div class="panel"><div class="eyebrow">THE WALK</div><h3>Year Walk</h3><p>在冬夜的特定時刻，獨自穿越荒野，尋求尚未發生之事的預兆。森林不回答問題；它只讓你看見自己無法承受的答案。</p></div><div class="panel"><div class="eyebrow">FIELD NOTES</div><h3>留下的痕跡</h3><p>多年以後，民俗學者 Theodor Almsten 開始追查 Daniel 的案件。散落的筆記、五個符號，以及一只沉默的木盒，將兩個時代連在一起。</p></div></div>
+<div class="status" id="progress-home"></div>
+</section>
+<section id="map" class="screen"><div class="section-head"><div><div class="eyebrow">THE WOODS / FIELD MAP</div><h2>森林探索地圖</h2><p class="muted">雪掩住了路。點選地圖上的地點，尋找留下的痕跡。</p></div><div class="sound"><span>林間聲響</span><button id="sound-toggle" aria-pressed="false">播放森林環境聲</button><span id="sound-status" class="small muted">需點擊播放</span></div></div>
+<div class="map-wrap" aria-label="可互動森林地圖">
+<svg class="map-path" viewBox="0 0 1000 600" preserveAspectRatio="none"><path d="M120 480 Q260 380 360 420 T570 300 T850 130 M350 420 Q300 250 460 180 T690 90" fill="none" stroke="#b7b69a" stroke-width="5" stroke-dasharray="4 15"/><path d="M590 300 Q680 360 760 440" fill="none" stroke="#9bb5bb" stroke-width="18" opacity=".35"/></svg>
+<span class="map-label" style="left:8%;top:8%">N O R R　/　北方</span><span class="map-label" style="right:8%;bottom:8%">THE OLD ROAD</span>
+<canvas id="forest-view" aria-hidden="true"></canvas>
+<button class="map-pin" style="left:17%;top:72%" data-place="mill"><b>磨坊</b><small>Mill</small></button>
+<button class="map-pin" style="left:43%;top:48%" data-place="forest"><b>森林深處</b><small>Deep Forest</small></button>
+<button class="map-pin" style="left:77%;top:70%" data-place="water"><b>溪流</b><small>Brook</small></button>
+<button class="map-pin" style="left:69%;top:20%" data-place="crossroads"><b>十字路口</b><small>Crossroads</small></button>
+<button class="map-pin" style="left:87%;top:36%" data-place="church"><b>教堂</b><small>Church</small></button>
+<button class="map-pin" style="left:27%;top:22%" data-place="graveyard"><b>墓園</b><small>Graveyard</small></button>
+<button class="map-pin locked-place" id="box-pin" style="left:48%;top:13%" data-place="box"><b>木盒所在處</b><small>Wooden Box</small></button>
+<div class="first-person-caption" id="scene-caption">THE FOREST IS WATCHING</div>
+</div><div class="panel place-detail" id="place-detail"><div class="eyebrow">UNEXPLORED</div><h3>選擇一處地點</h3><p>地圖上的每一處都留下了不同的聲音。走近一些。</p></div>
+<div class="status" id="map-status"></div>
+<div class="panel journey-panel" style="margin-top:1.2rem">
+  <div class="eyebrow">YOUR FOOTSTEPS / THE WINTER ROUTE</div>
+  <h3 id="journey-heading">第一道腳印，從磨坊開始</h3>
+  <p id="journey-copy" class="small muted">沿著雪地裡若隱若現的足跡前進。每抵達一處，森林便在身後合攏一段路。</p><p class="small muted"><span class="footstep">👣</span> 每次按下「沿著腳印前進」，你都會實際走向下一個地點；也可以在地圖上回訪已到過的地方。</p>
+  <div class="journey-track" id="journey-track"></div>
+  <div class="row" style="align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap">
+    <span class="small muted" id="journey-count">旅程：0 / 5 處</span>
+    <button class="primary" id="walk-next">沿著腳印前進　→</button>
+  </div>
+</div></section>
+<section id="bestiary" class="screen"><div class="section-head"><div><div class="eyebrow">FOLKLORE INDEX / FIVE FIGURES</div><h2>民俗生物圖鑑</h2><p class="muted">四位 Watchers。以及一種不屬於牠們的亡魂。</p></div></div>
+<div class="creature-grid" id="creature-list"></div><div class="panel creature-detail" id="creature-detail"><div class="eyebrow">INDEX</div><h3>選擇一個名字</h3><p>有些存在守望，有些只是被留下。</p></div></section>
+<section id="diary" class="screen"><div class="section-head"><div><div class="eyebrow">THEODOR ALMSTEN / PRIVATE PAPERS</div><h2>散頁日記</h2><p class="muted">頁碼並不連續。日期也未必代表書寫的先後。</p></div></div>
+<div class="diary" id="diary-page"><div class="eyebrow" id="diary-date">NOTE 03 / WINTER</div><h3 id="diary-title">森林裡的注視</h3><p id="diary-text"></p></div>
+<div class="diary-controls"><button id="diary-prev">← 前一頁</button><span id="diary-count" class="muted small">1 / 7</span><button id="diary-next">後一頁 →</button></div>
+<div class="panel lock-panel" id="diary-lock-panel"><div class="eyebrow">THEODOR'S HIDDEN NOTE / 1894</div><h3>日記下方的數字鎖</h3><p class="small muted">日記裡留下了磨坊學徒的身分、Year Walk 的日期，以及木盒開啟的時間。把這些線索放在一起，輸入你推理出的年份。</p><div class="row" style="justify-content:center;align-items:center;gap:.5rem;flex-wrap:wrap"><input id="diary-code" inputmode="numeric" maxlength="4" placeholder="YEAR" aria-label="輸入推理出的年份"><button id="unlock-diary-note">確認</button></div><p id="diary-code-message" class="small muted" aria-live="polite"></p></div>
+<div id="diary-hidden-note" class="panel hidden"><div class="eyebrow">THEODOR / THE OTHER SIDE OF THE PAGE</div><h3>被折起的另一面</h3><p>我曾以為自己只是在研究 Daniel。如今我懷疑，研究這件事本身，是否早已成為某種召喚。</p><p>「Because they watch.」</p><p>我必須讓 Daniel 知道森林裡確實有 Watchers。牠們會出現在 Year Walker 的路上，也一直注視著他。Daniel 必須小心，不能把牠們的警告當成挑戰。</p><p>我曾試著把一封信送進裂縫，收信人的名字是 Daniel Svensson。我把信留在木盒所在處，因為那裡最接近兩個年份重疊的地方。信裡只有一個意思：你還可以救他，不要鑄下大錯。</p></div>
+</section>
+<section id="box" class="screen"><div class="section-head"><div><div class="eyebrow">FIVE MARKS / ONE PREDICTION</div><h2>五符號木盒</h2><p class="muted">這不是一個能直接抵達的地方。帶齊五處刻痕與五則日期紀錄後，木盒才會解除封印。</p></div></div>
+<div class="panel"><div class="eyebrow">EVIDENCE / TWO SEPARATE RECORDS</div><h3>日期留在紙上，刻痕留在森林</h3><p>日記只記下日期與地點；地圖只留下木頭上的形狀。它們沒有被寫在同一頁。先走遍五處，再翻閱五則有日期的紀錄，才能把兩份證據拼在一起。</p><div class="status" id="box-evidence-status"></div><div class="row" style="justify-content:center;gap:.6rem;flex-wrap:wrap"><button id="to-diary">查閱日記日期</button><button id="to-map">返回森林尋找刻痕</button></div></div>
+<div class="box-scene"><div class="woodbox" id="woodbox" aria-label="木盒"></div><p class="muted small">Daniel 在 1895 年 1 月 1 日午夜後第一分鐘打開了它。</p></div>
+<div class="panel lock-panel" id="puzzle-panel"><div class="eyebrow">SEQUENCE / 5 POSITIONS</div><h3>依日期排列符號</h3><div class="symbol-slots" id="symbol-slots"></div><button class="primary" id="check-box">確認符號</button><p id="box-message" class="small muted" aria-live="polite"></p></div>
+<div id="box-contents" class="panel hidden"><div class="eyebrow">INSIDE THE BOX / 01:00</div><h3>木盒裡的三件物品</h3><p>紙張上凝著冷氣。信件的折痕裡有一道霜，像是剛穿過木盒旁的時空裂縫。</p><div class="contents show">
+<button class="object" data-object="newspaper"><span>📰</span><strong>報紙</strong><small>一則尚未發生的消息</small></button>
+<button class="object" data-object="letter"><span>✉️</span><strong>Theodor 的信</strong><small>穿過時空裂縫的警告</small></button>
+<button class="object" data-object="knife"><span>🔪</span><strong>刀</strong><small>冰冷的金屬與命運</small></button></div><div class="object-view" id="object-view"></div></div>
+</section>
+<section id="ending" class="screen"><div class="section-head"><div><div class="eyebrow">THE LAST CHOICE</div><h2>森林之外，或森林之中</h2><p class="muted">信已經送到。現在，輪到你決定要如何帶走這段故事。</p></div></div>
+<div id="ending-choices" class="endings">
+<button class="ending" data-ending="forget"><div class="eyebrow">I / LEAVE</div><h3>走出森林，遺忘故事</h3><p>離開這片雪林，讓名字與預言都留在身後。</p></button>
+<button class="ending" data-ending="bring"><div class="eyebrow">II / REMEMBER</div><h3>把故事帶回現實</h3><p>帶著 Theodor 的信與 Daniel 的故事，回到仍有人能聽見的世界。</p></button>
+<button class="ending" data-ending="enter"><div class="eyebrow">III / YEAR WALK</div><h3>自己走入年行</h3><p>不再只看著 Daniel 的路。你決定踏進那個尚未結束的夜晚。</p></button>
+</div><div id="ending-result" class="ending-result hidden"></div></section>
+</main><footer><div class="shell">YEAR WALK　·　THE SNOW REMEMBERS　　<button id="reset" style="float:right;padding:.2rem .5rem;font-size:.7rem">清除進度／重新開始</button></div></footer><div class="toast" id="toast" role="status"></div><div class="walk-overlay" id="walk-overlay"><div class="walk-tunnel" aria-hidden="true"><span class="walk-tree t1"></span><span class="walk-tree t2"></span><span class="walk-tree t3"></span><span class="walk-tree t4"></span><div class="walk-path"></div></div><div class="walk-message"><div class="walk-words" id="walk-words">踏進雪裡</div><div class="tracks">·　·　·　·　·</div></div></div>
+<div class="float-journal">
+  <div class="journal-drawer" id="journal-drawer" aria-hidden="true">
+    <div class="eyebrow">FIELD JOURNAL / MEMORY OF SNOW</div><h3>隨身線索簿</h3>
+    <div class="journal-progress"><span id="journal-progress-bar" style="width:0%"></span></div>
+    <p class="small muted" id="journal-progress-text">尚未留下任何痕跡。</p>
+    <div class="journal-section"><b>地點線索</b><ul id="journal-places"></ul></div>
+    <div class="journal-section"><b>Theodor 的日期</b><ul id="journal-dates"></ul></div>
+    <div class="journal-section"><b>五道刻痕</b><ul id="journal-marks"></ul></div>
+    <div class="journal-section"><b>已解鎖的記憶</b><ul id="journal-unlocks"></ul></div>
+    <button id="journal-close" style="width:100%">闔上筆記</button>
+  </div>
+  <button class="journal-toggle" id="journal-toggle" aria-label="開啟線索日誌" aria-expanded="false">✧</button>
+</div>
+<script>
+(()=>{
+'use strict';
+const $=id=>document.getElementById(id);
+const state={intro:false,places:[],creatures:[],diaries:[],diaryNote:false,boxSelections:['','','','',''],boxOpened:false,objectsViewed:[],clues:[],ending:null};
+const save=()=>{try{localStorage.setItem('yearwalk-new-save-v6',JSON.stringify(state))}catch(e){}};
+const toast=msg=>{const t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('show'),2300)};
+const route=['mill','forest','water','crossroads','church','graveyard','box'];
+const clueRoute=route.slice(0,6);
+const locationsComplete=()=>clueRoute.every(k=>state.places.includes(k));
+const datedDiaryCount=()=>diary.filter(d=>d.place&&state.diaries.includes(d.date)).length;
+const cluesComplete=()=>locationsComplete()&&state.places.includes('box')&&datedDiaryCount()===5;
+const fateComplete=()=>state.boxOpened&&['newspaper','letter','knife'].every(x=>state.objectsViewed.includes(x));
+const updateLocks=()=>{
+  const box=$('nav-box'), fate=$('nav-ending'), pin=$('box-pin');
+  const boxVisible=locationsComplete();
+  box.classList.toggle('hidden',!boxVisible);box.disabled=!cluesComplete();box.textContent='木盒';
+  fate.classList.toggle('hidden',!fateComplete());fate.disabled=!fateComplete();fate.textContent='命運';
+  if(pin)pin.classList.toggle('locked-place',!boxVisible);
+  renderBoxEvidence();renderJourney();renderLedger();renderJournal();
+};
+const go=id=>{
+  if(id==='box'&&!cluesComplete()){toast('木盒仍被封住：先找齊五處刻痕與五則日期紀錄。');return}
+  if(id==='ending'&&!fateComplete()){toast('命運尚未揭示：先打開木盒，逐一查看裡面的三件物品。');return}
+  document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('active',s.id===id));document.querySelectorAll('[data-go]').forEach(b=>b.classList.toggle('active',b.dataset.go===id));window.scrollTo({top:0,behavior:'smooth'});if(id==='home')renderProgress()};
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
+$('begin').addEventListener('click',()=>{state.intro=true;save();go('map');toast('森林已經記住你的腳步。')});
+function renderJourney(){
+  const done=route.filter(k=>state.places.includes(k)).length;
+  const last=route.filter(k=>state.places.includes(k)).slice(-1)[0];
+  const next=route.find(k=>!state.places.includes(k));
+  $('journey-count').textContent=`旅程：${done} / 7 處`;
+  $('journey-heading').textContent=done===0?'第一道腳印，從磨坊開始':done===7?'七處都已走過。木盒的封印正在鬆動。':`你已走到：${places[last].name}`;
+  $('journey-copy').textContent=done===7?'身後的路被風雪抹去。七處地點的線索已經收齊；五道刻痕與日記日期仍需逐一核對。':done===0?'沿著雪地裡若隱若現的足跡前進。每抵達一處，森林便會在身後合攏一段路。':`腳印往${places[next].name}延伸。回頭看，${done}段路已被雪重新覆蓋。`;
+  $('journey-track').innerHTML=route.map((k,i)=>`<div class="journey-step ${state.places.includes(k)?'done':''} ${next===k?'current':''}"><b>${String(i+1).padStart(2,'0')}</b>${places[k].name}</div>`).join('');
+  $('walk-next').disabled=!next;
+  $('walk-next').textContent=next?`沿著腳印前往「${places[next].name}」　→`:'旅程已抵達木盒';
+}
+function renderProgress(){$('progress-home').innerHTML=`<span>序章：${state.intro?'已踏入森林':'尚未開始'}</span><span>地點：${state.places.length}/7</span><span>日記：${state.diaries.length}/5</span><span>木盒：${cluesComplete()?(state.boxOpened?'已開啟':'已解鎖'):'封印中'}</span><span>命運：${fateComplete()?'已解鎖':'未揭示'}</span>`}
+const places={
+mill:{name:'磨坊',en:'The Mill',desc:'磨坊的水輪早已停轉。工作桌上留著一圈麵粉，窗邊木板刻著 Stina 的名字。門後的帳簿被潮氣浸軟，最後一頁停在 1894 年。',clue:'Daniel Svensson 是磨坊學徒；Stina 曾警告他不要進行 Year Walk。',mark:'▽',note:'10 月 8 日的日記也提到這裡。木板刻痕旁有一枚倒置的三角。'},
+forest:{name:'森林深處',en:'Deep Forest',desc:'樹幹密得像一排沉默的旁觀者。雪地上的腳印走到枯樹前便突然中斷，枝頭卻落下一片新鮮羽毛。',clue:'枝梢的視線與沒有來源的羽毛。',mark:'◑',note:'10 月 30 日的紀錄指向這片林地。圓影像被夜色遮去一半。'},
+water:{name:'溪流',en:'The Brook',desc:'溪水沒有結冰。水面映出一匹馬的輪廓，岸邊有四點微弱的藍光，像有人把夜晚分成四份。',clue:'四個 Myling 與溪馬留下的藍色火焰。',mark:'□',note:'11 月 19 日的日記記下四點藍光。Brook Horse 將四個 Myling 帶入水中，Myling 並非 Watcher。'},
+crossroads:{name:'十字路口',en:'The Crossroads',desc:'三條被雪覆蓋的小徑在此交會。路標上沒有地名，只有一條被刮去的箭頭。風從每個方向同時吹來。',clue:'三條路都留下相同的腳印，卻沒有一條能追溯到來處。',mark:'',note:'Theodor 在散頁中寫下：選擇方向，不代表選擇抵達的時間。這裡沒有符號，只有一個關於路徑的提醒。'},
+church:{name:'教堂',en:'The Church',desc:'教堂的門沒有上鎖，卻像被什麼從裡面抵住。門檻前有爪印，鐘繩緩緩擺動，沒有鐘聲。',clue:'守門者的足跡與無聲的鐘繩。',mark:'△',note:'11 月 29 日的日記提到門檻。此處以黑山羊呈現 Church Grim，但民俗各地形象並不相同。'},
+graveyard:{name:'墓園',en:'The Graveyard',desc:'墓碑被雪埋到只剩頂端。枯樹的枝條伸向一塊沒有名字的石碑，雪下傳來短促的哭聲，隨即停止。',clue:'一座無名墓與雪下的哭聲；不要把亡魂與守望者混為一談。',mark:'',note:'這裡的哭聲使人想起 Myling 的傳說。它不是四位 Watchers 之一，也沒有留下可供排列的刻痕。'},
+box:{name:'木盒所在處',en:'The Wooden Box',desc:'林木在這裡突然退開，露出一座被雪覆住的石台。木盒就放在中央，盒蓋上的弧形刻痕仍沾著冰。它似乎等候五道符號與五頁日期紀錄。',clue:'木盒與最後一道弧形刻痕。',mark:'◡',note:'12 月 18 日的日記將最後一個日期留在此處。木盒只有在其他地點的線索都被找到後才會顯現。'}
+};
+const placeArt={
+mill:`<svg viewBox="0 0 240 150" role="img" aria-label="雪中的磨坊"><rect width="240" height="150" fill="#1b2926"/><path d="M0 118L70 88 135 112 240 80v70H0" fill="#c4cbbd" opacity=".35"/><path d="M58 74h112v61H58z" fill="#473f32"/><path d="M48 75l65-44 70 44z" fill="#222a24"/><rect x="92" y="89" width="34" height="46" fill="#151c19"/><circle cx="183" cy="103" r="25" fill="none" stroke="#a99b79" stroke-width="6"/><path d="M183 78v50M158 103h50M165 85l36 36M201 85l-36 36" stroke="#a99b79" stroke-width="4"/><path d="M0 136h240" stroke="#e1e2d6" stroke-width="3" opacity=".4"/></svg>`,
+forest:`<svg viewBox="0 0 240 150" role="img" aria-label="深林與枯樹"><rect width="240" height="150" fill="#14201d"/><circle cx="178" cy="30" r="18" fill="#b9c1b0" opacity=".5"/><g fill="#070d0c"><path d="M18 150L35 20 58 150zM64 150L84 0 110 150zM142 150L159 15 185 150zM190 150L215 5 239 150z"/></g><path d="M105 150Q111 108 120 78Q129 108 138 150" fill="#d1d4c6" opacity=".25"/><path d="M84 55l25 15-22 4M145 38l-23 18 28 0" stroke="#89988a" stroke-width="3" fill="none"/></svg>`,
+water:`<svg viewBox="0 0 240 150" role="img" aria-label="溪流與水中馬影"><rect width="240" height="150" fill="#172421"/><path d="M0 88Q55 48 110 88T240 84V150H0" fill="#38535a"/><path d="M0 107Q60 75 120 110T240 102" fill="none" stroke="#b4c6c0" stroke-width="3" opacity=".55"/><path d="M92 73q10-22 34-15l14 15-5 13-17-5-12 12-17-5z" fill="#111916"/><path d="M132 58l10-20 7 22" fill="#111916"/><g fill="#9bc7c4"><circle cx="46" cy="108" r="4"/><circle cx="65" cy="121" r="3"/><circle cx="181" cy="105" r="4"/><circle cx="202" cy="122" r="3"/></g></svg>`,
+crossroads:`<svg viewBox="0 0 240 150" role="img" aria-label="三條雪路交會"><rect width="240" height="150" fill="#202a25"/><path d="M105 150L115 68 0 18 0 0 133 66 240 5v22L135 90 155 150z" fill="#c1c9bd" opacity=".48"/><path d="M120 70V20M120 34L82 8M120 34l43-25" stroke="#5a5141" stroke-width="6"/><path d="M81 8h-18M164 9h18" stroke="#b8a987" stroke-width="4"/></svg>`,
+church:`<svg viewBox="0 0 240 150" role="img" aria-label="雪夜教堂與守門者"><rect width="240" height="150" fill="#18211e"/><path d="M58 72h125v70H58z" fill="#555347"/><path d="M48 73l72-49 73 49z" fill="#262c26"/><path d="M103 26V5h35v21M120 5V0" stroke="#b8b49c" stroke-width="4"/><path d="M103 142v-42q17-25 34 0v42" fill="#111714"/><path d="M20 130q8-28 26-16l9 11 10-9 12 14z" fill="#070a09"/><circle cx="39" cy="121" r="2" fill="#d0c49e"/><circle cx="51" cy="121" r="2" fill="#d0c49e"/></svg>`,
+graveyard:`<svg viewBox="0 0 240 150" role="img" aria-label="雪覆墓園"><rect width="240" height="150" fill="#1b2521"/><path d="M0 115Q60 94 120 117T240 108V150H0" fill="#b9c2b7" opacity=".3"/><path d="M48 118V80q0-18 17-18t17 18v38M126 124V89q0-20 20-20t20 20v35" fill="#676b5d" stroke="#b2b19b" stroke-width="3"/><path d="M65 68V51M56 59h18M146 76V57M136 66h20" stroke="#b8b59e" stroke-width="4"/><path d="M195 130V12M195 45l-28-20M195 65l28-28M195 85l-30-5" stroke="#080e0c" stroke-width="8"/></svg>`,
+box:`<svg viewBox="0 0 240 150" role="img" aria-label="石台上的木盒"><rect width="240" height="150" fill="#151d1b"/><path d="M28 117l90-29 95 29-91 25z" fill="#70796c"/><path d="M77 73l43-22 49 22-47 23z" fill="#76593b" stroke="#b09466" stroke-width="3"/><path d="M77 73v35l45 20V96zM169 73v35l-47 20V96z" fill="#3a2a1c" stroke="#9a7b4e" stroke-width="3"/><path d="M120 51v45" stroke="#c2a878" stroke-width="3"/><path d="M111 54q9-13 18 0" fill="none" stroke="#d3c5a0" stroke-width="3"/></svg>`
+};
+function artForPlace(key){return placeArt[key]||''}
+document.querySelectorAll('[data-place]').forEach(btn=>{const k=btn.dataset.place;const b=btn.querySelector('b'),sm=btn.querySelector('small');if(b&&sm)btn.innerHTML=`<span class="pin-art">${artForPlace(k)}</span><b>${b.textContent}</b><small>${sm.textContent}</small>`});
+function explore(key){const p=places[key];if(!p)return;if(key==='box'&&!locationsComplete()){toast('石台仍藏在林霧裡。先尋遍六處地點。');return}if(!state.places.includes(key))state.places.push(key);if(!state.clues.includes(p.clue))state.clues.push(p.clue);save();document.querySelectorAll('[data-place]').forEach(b=>b.classList.toggle('done',state.places.includes(b.dataset.place)));$('scene-caption').textContent=`${p.en.toUpperCase()} / FOOTSTEPS REMAIN`;$('place-detail').classList.remove('arrival');void $('place-detail').offsetWidth;$('place-detail').classList.add('arrival');$('place-detail').innerHTML=`<figure class="place-illustration">${artForPlace(key)}</figure><div class="eyebrow">${p.en.toUpperCase()}</div><h3>${p.name}</h3><p>${p.desc}</p><span class="clue">線索：${p.clue}</span>${p.mark?`<div class="mark-found"><span class="small muted">木頭上的刻痕</span><strong>${p.mark}</strong></div>`:''}<p class="small muted">${p.note}</p><button id="place-diary">記下這段發現</button> <button id="place-bestiary">查看相關圖鑑</button>`;$('place-diary').onclick=()=>{if(key==='water'||key==='graveyard')showCreature('myling');else if(key==='church')showCreature('grim');else if(key==='forest')showCreature('raven');else if(key==='crossroads')go('diary');else {go('diary');const target=diary.findIndex(d=>d.place===key);if(target>=0){diaryIndex=target;showDiary()}}};$('place-bestiary').onclick=()=>{go('bestiary');showCreature(key==='water'?'horse':key==='church'?'grim':key==='forest'?'raven':key==='graveyard'?'myling':'huldra')};$('map-status').innerHTML=state.places.map(k=>`<span>${places[k].name} ✓</span>`).join('');renderProgress();updateLocks();renderLedger();toast('腳步停在：'+p.name)}
+function playFootstep(){try{if(!audio||audio.state!=='running')return;const now=audio.currentTime;[0,.24].forEach((delay,i)=>{const o=audio.createOscillator(),g=audio.createGain(),f=audio.createBiquadFilter();o.type='triangle';o.frequency.setValueAtTime(i?82:105,now+delay);o.frequency.exponentialRampToValueAtTime(42,now+delay+.16);f.type='lowpass';f.frequency.value=180;g.gain.setValueAtTime(.0001,now+delay);g.gain.exponentialRampToValueAtTime(.07,now+delay+.018);g.gain.exponentialRampToValueAtTime(.0001,now+delay+.18);o.connect(f);f.connect(g);g.connect(audio.__master);o.start(now+delay);o.stop(now+delay+.19)})}catch(e){}}
+async function walkTo(key){
+  playFootstep();
+  const overlay=$('walk-overlay'),words=$('walk-words'),wrap=document.querySelector('.map-wrap');
+  words.textContent=`穿過雪地，走向${places[key].name}`;document.body.classList.add('walking-now');
+  overlay.classList.add('show');overlay.classList.remove('moving');void overlay.offsetWidth;overlay.classList.add('moving');
+  if(wrap){wrap.classList.remove('walking');void wrap.offsetWidth;wrap.classList.add('walking')}
+  await new Promise(resolve=>window.setTimeout(resolve,1050));
+  overlay.classList.remove('show','moving');document.body.classList.remove('walking-now');explore(key);
+  $('place-detail').classList.remove('walk-flash');void $('place-detail').offsetWidth;$('place-detail').classList.add('walk-flash');
+}
+document.querySelectorAll('[data-place]').forEach(b=>b.addEventListener('click',()=>walkTo(b.dataset.place)));
+$('walk-next').onclick=()=>{const next=route.find(k=>!state.places.includes(k));if(next){walkTo(next).then(()=>$('place-detail').scrollIntoView({behavior:'smooth',block:'center'}))}};
+const creatures=[
+{id:'huldra',name:'Huldra',kind:'WATCHER',sigil:'🧝‍♀️',intro:'她的歌聲像林間風，總在你轉身時停下。美麗並非邀請，而是一種讓人忘記歸途的力量。',folk:'瑞典民俗中的森林女性精靈，常與誘惑、森林深處及危險相連。不同地區的傳說對她的外貌與意圖各有描述。',game:'她的存在與森林的異常相互呼應；那些像人聲的呼喚，未必來自人。',relation:'她與其他三位 Watchers 同列。她不是 Myling，也不替亡魂發聲。'},
+{id:'horse',name:'Brook Horse / Bäckahäst',kind:'WATCHER',sigil:'🐎',intro:'水面上有一匹馬。牠低下頭，讓你相信只要靠近，就能看清牠的眼睛。',folk:'與溪流及水域相連的超自然馬匹，常以美麗或溫馴的姿態引誘人接近水邊。',game:'Daniel 找回四個 Myling 後，Brook Horse 帶著牠們沉入水中，留下藍色火焰。',relation:'牠屬於四位 Watchers 之一；牠與 Myling 的關係發生在遊戲事件中，但 Myling 並不因此成為 Watcher。'},
+{id:'raven',name:'Night Raven',kind:'WATCHER',sigil:'🐦‍⬛',intro:'牠不鳴叫，只在你看不見的枝頭換了位置。每當你聽見翅膀聲，某件事便已經太遲。',folk:'與死亡、厄運及不祥消息相連的黑暗鳥類意象，常被視為預兆與觀察者。',game:'牠的出現使森林裡的每個聲響都像警告。牠似乎知道 Year Walker 將走向哪裡。',relation:'牠與 Huldra、Brook Horse、Church Grim 同屬 Watchers。'},
+{id:'grim',name:'Church Grim',kind:'WATCHER',sigil:'🐐',intro:'墓園邊緣站著一頭黑色山羊。牠沒有叫聲，只用沉默守著門檻，不讓活人輕易通過。',folk:'守護教堂與墓地的靈體。民俗原型常見黑狗形象，也存在其他地方性描繪。',game:'牠以山羊的形象守在教堂門口，是 Daniel Year Walk 過程中的重要守門者；教堂入口與墓地因此成為試煉。',relation:'牠是四位 Watchers 之一。本次旅程以山羊形象呈現牠；不同地方的民俗描繪仍有差異。'},
+{id:'myling',name:'Myling',kind:'UNQUIET DEAD',sigil:'👻',intro:'雪裡有很輕的哭聲。聲音太小，彷彿害怕驚動埋葬牠的人。',folk:'瑞典民俗中與未受妥善安葬的嬰兒亡魂相關的存在；傳說常伴隨哭聲、重量與要求被安葬的意象。',game:'Daniel 找回四個 Myling。之後 Brook Horse 帶牠們沉入水中，水面留下藍色火焰。',relation:'Myling 不屬於四位 Watchers。溪馬與嬰兒亡魂的關聯也見於民俗敘事，但遊戲中的四個亡魂事件有其具體呈現。'}
+];
+function renderCreatures(){$('creature-list').innerHTML=creatures.map(c=>`<button class="creature-card ${state.creatures.includes(c.id)?'':'locked'}" data-creature="${c.id}"><span class="sigil">${c.sigil}</span><b>${c.name}</b><small class="muted">${c.kind}</small></button>`).join('');document.querySelectorAll('[data-creature]').forEach(b=>b.addEventListener('click',()=>showCreature(b.dataset.creature)))}
+function showCreature(id){const c=creatures.find(x=>x.id===id);if(!c)return;if(!state.creatures.includes(id))state.creatures.push(id);save();renderCreatures();$('creature-detail').innerHTML=`<div class="woodcut">${c.sigil}</div><div class="eyebrow">${c.kind}</div><h3>${c.name}</h3><p>${c.intro}</p><div class="rule"></div><h4>民俗背景</h4><p>${c.folk}</p><h4>遊戲中的線索</h4><p>${c.game}</p><h4>關聯</h4><p>${c.relation}</p>`}
+renderCreatures();
+const diary=[
+{date:'NOTE 03 / 19 NOV',title:'水邊的空白',place:'water',text:'11 月 19 日。我在黑水邊停留。岸上有四點藍光，像有人把夜晚分成四份。筆記裡沒有記下牠們的名字，只寫了：不要把被帶走的，誤認為守望者。'},
+{date:'NOTE 01 / 08 OCT',title:'磨坊的名字',place:'mill',text:'10 月 8 日。回到磨坊查訪。Daniel Svensson 是這裡的學徒。Stina 提過另一位求婚者，也警告他不要進行 Year Walk；她的表親曾因此喪命。'},
+{date:'NOTE 05 / 18 DEC',title:'石台',place:'box',text:'12 月 18 日。我在森林深處的石台旁找到木盒。盒蓋上有一道弧形刻痕。這裡不是終點；它只是把所有紀錄收攏的地方。'},
+{date:'NOTE 02 / 30 OCT',title:'樹梢的視線',place:'forest',text:'10 月 30 日。深入森林。枝頭沒有鳥，雪地卻有羽毛。有人在暗處注視；我不確定那是 Night Raven，還是我開始把每一個聲音都當成牠。'},
+{date:'NOTE 04 / 29 NOV',title:'門檻',place:'church',text:'11 月 29 日。古老教堂的門檻前有爪印。Church Grim 的傳說在此地流傳；我只記錄足跡，不替牠決定形貌。'},
+{date:'NOTE 06 / 27 DEC',title:'年份的縫隙',place:null,text:'我把三個日期寫在同一頁：Daniel 是磨坊學徒；他在 12 月 31 日夜裡進行 Year Walk；木盒則在新年後第一分鐘，也就是 1895 年 1 月 1 日 00:01 開啟。這些紀錄指向的不是 1895，而是他踏入森林的那一年——1894。\n\n我也終於明白，Because they watch. Theodor 想讓 Daniel 知道，森林裡確實存在 Watchers。牠們會注視 Year Walker，也可能出現在他的路上；他必須小心，不要把牠們的警告誤認成挑戰。Theodor 在另一張草稿上寫著：\"I know you want to cross the rift, but the Watchers won’t let you.\"'},
+{date:'UNSENT / THROUGH THE RIFT',title:'給 Daniel 的信',place:null,text:'我把信放在木盒所在處，靠近那道時空裂縫。那是唯一可能讓紙張穿過年份的地方。信不是要告訴 Daniel 他必須接受命運，而是要提醒他：他還來得及救人，還來得及不犯下那個大錯。若 Watchers 站在他的路上，就請他把那當成警告，而不是挑戰。'}
+];
+let diaryIndex=0;
+try{const savedDiary=JSON.parse(localStorage.getItem('yearwalk-new-save-v6')||'null');if(savedDiary&&savedDiary.diaryNote){state.diaryNote=true;}}catch(e){}
+function showDiary(collect=true){const d=diary[diaryIndex];$('diary-page').classList.add('turn');setTimeout(()=>$('diary-page').classList.remove('turn'),240);$('diary-date').textContent=d.date;$('diary-title').textContent=d.title;$('diary-text').textContent=d.text;$('diary-count').textContent=`${diaryIndex+1} / ${diary.length}`;if(collect&&d.place&&!state.diaries.includes(d.date))state.diaries.push(d.date);const old=$('diary-place-link');if(old)old.remove();if(d.place){const b=document.createElement('button');b.id='diary-place-link';b.textContent='在地圖查看這則紀錄的地點';b.style.marginTop='.7rem';b.onclick=()=>{go('map');walkTo(d.place)};$('diary-page').appendChild(b)}save();renderProgress();updateLocks();renderLedger()}
+$('diary-prev').onclick=()=>{diaryIndex=(diaryIndex+diary.length-1)%diary.length;showDiary(true)};
+$('diary-next').onclick=()=>{diaryIndex=(diaryIndex+1)%diary.length;showDiary(true)};showDiary(false);if(state.diaryNote)$('diary-hidden-note').classList.remove('hidden');
+$('unlock-diary-note').onclick=()=>{if($('diary-code').value.trim()==='1894'){state.diaryNote=true;save();$('diary-hidden-note').classList.remove('hidden');$('diary-code-message').textContent='墨跡慢慢浮現。日記的背面還有一段紀錄。';toast('隱藏日記已解鎖。')}else{$('diary-code-message').textContent='年份不對。回到日記，重新整理三個時間線索。'}};
+const symbols=['□','◡','△','▽','◑'];const slots=$('symbol-slots');
+slots.innerHTML=Array.from({length:5},(_,i)=>`<label class="symbol-slot"><span class="small muted">第 ${i+1} 位</span><strong id="symbol-${i}">？</strong><select aria-label="第 ${i+1} 個符號" data-slot="${i}"><option value="">選擇刻痕</option>${symbols.map(s=>`<option value="${s}">${s}</option>`).join('')}</select></label>`).join('');
+function renderBoxEvidence(){const el=$('box-evidence-status');if(!el)return;const dated=diary.filter(d=>d.place&&state.diaries.includes(d.date)).length;const marks=route.filter(k=>places[k].mark&&state.places.includes(k)).length;el.innerHTML=`<span>森林刻痕：${marks}/5</span><span>日期紀錄：${dated}/5</span><span>木盒：${cluesComplete()?'已解鎖':'封印中'}</span><span>命運：${fateComplete()?'已解鎖':'尚未揭示'}</span>`}
+function renderLedger(){
+  const marks=$('ledger-marks'),dates=$('ledger-dates');if(!marks||!dates)return;
+  const found=route.filter(k=>places[k].mark&&state.places.includes(k));
+  marks.innerHTML=found.length?found.map(k=>`<li><b>${places[k].name}</b>：刻痕 <strong>${places[k].mark}</strong></li>`).join(''):'<li>尚未發現</li>';
+  const read=diary.filter(d=>d.place&&state.diaries.includes(d.date));
+  dates.innerHTML=read.length?read.map(d=>`<li><b>${d.date.replace('NOTE ','')}</b>：${places[d.place].name}</li>`).join(''):'<li>尚未讀取</li>';
+  $('ledger-status').innerHTML=`<span>刻痕 ${found.length}/5</span><span>日期 ${read.length}/5</span><span>${cluesComplete()?'所有地點與日期已齊，可以前往木盒':'探索六處地點，再讀取五則日期紀錄'}</span>`;
+}
+
+document.querySelectorAll('[data-slot]').forEach(sel=>sel.addEventListener('change',()=>{const i=+sel.dataset.slot;state.boxSelections[i]=sel.value;$('symbol-'+i).textContent=sel.value||'？';save()}));
+$('check-box').onclick=()=>{if(!cluesComplete()){ $('box-message').textContent='封印尚未解除。六處森林地點、木盒所在處，以及五則日期紀錄都必須收集完成。';return}const code=state.boxSelections.join('');if(state.boxSelections.some(x=>!x)){$('box-message').textContent='木盒仍在等待。五個位置都需要留下記號。';return}if(code==='▽◑□△◡'){state.boxOpened=true;save();$('woodbox').classList.add('open');setTimeout(()=>{$('box-contents').classList.remove('hidden');$('puzzle-panel').classList.add('hidden');updateLocks();toast('木盒的鎖舌退開了。')},850)}else{$('box-message').textContent='刻痕沒有依照正確的時間排列。回到日記，確認每個地點的日期，再重新排列。'}};
+$('to-diary').onclick=()=>go('diary');$('to-map').onclick=()=>go('map');
+const objects={newspaper:{title:'報紙',text:'1895 年 1 月的舊報紙。版面中央是一則關於 Daniel Svensson 的消息。字句像從未來寄來：一個磨坊學徒，將因 Stina Nilsson 之死而受審。'},letter:{title:'Theodor 寄給 Daniel 的信',text:`Daniel：
+
+如果你讀到這封信，代表它終於穿過了木盒所在的時空裂縫。我不知道這幾行字能否及時抵達，但你還可以救他。
+
+我必須先告訴你一件事：森林裡有 Watchers。牠們確實存在，而且一直注視著 Year Walker。當你在路上看見牠們，或發現牠們試圖阻止你時，請小心。那是警告，不要把牠們當成需要征服的敵人，也不要繼續挑戰牠們。
+
+我看見了那把刀，也看見了你可能鑄下的大錯。請停下來。不要讓恐懼與嫉妒替你做出選擇。你還有機會救他，也還有機會阻止這場悲劇。
+
+我把信放在木盒所在處，因為那裡貼近時空裂縫。這是我能想到唯一能把警告送到你手中的方法。
+
+——Theodor Almsten`},knife:{title:'刀',text:'一把短刀。刀刃冷得像剛從雪裡取出。它沒有說明誰會握住它；報紙卻已經把結局寫在紙上。'}};
+document.querySelectorAll('[data-object]').forEach(b=>b.onclick=()=>{const o=objects[b.dataset.object];$('object-view').classList.add('show');$('object-view').innerHTML=`<h3>${o.title}</h3><p>${o.text}</p>`;if(!state.clues.includes(o.title))state.clues.push(o.title);if(!state.objectsViewed.includes(b.dataset.object))state.objectsViewed.push(b.dataset.object);save();updateLocks();});
+const endingText={
+forget:{title:'雪把一切留在身後',text:'你轉過身，沿著來時的腳印走向森林之外。Theodor 的信留在木盒裡，Daniel 的名字也留在紙頁之間。你不再追問預言是否能被改變。\n\n走出樹影時，風雪忽然停了。你記不起那封信的每一個字，也想不起 Watchers 的面孔。只有鞋底的雪慢慢融化，像這段故事從未跟你離開過。'},
+bring:{title:'把故事帶回人間',text:'你將 Theodor 的信仔細收好，連同日記裡的日期與符號，一起帶回森林之外。你知道沒有人能輕易相信這些事，但你仍決定把 Daniel 的故事說出來。\n\n你不會宣稱自己能改寫他的命運。你只想讓那封警告不再被埋在裂縫旁，讓後來的人知道：Watchers 曾經試著阻止一場悲劇，而 Theodor 曾經跨越時間，想把一句「你還可以救他」送到 Daniel 手中。'},
+enter:{title:'年行仍在繼續',text:'你沒有走向出口，也沒有把信帶回現實。你將手放在裂縫邊緣，讓冰冷的黑暗吞沒指尖。森林裡的鐘聲倒著響起，雪花停在半空。\n\n四位 Watchers 在遠處同時轉身。這一次，牠們沒有擋路。你踏進兩個年份重疊的地方，聽見有人在你耳邊輕聲念出你的名字。那不是 Daniel，也不是 Theodor。\n\n你終於明白，年行從來不只是一段路。當你走進去，森林便開始記得你。'}
+};
+function endingArt(key){
+const common='xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img"';
+if(key==='forget')return `<svg ${common} aria-label="走出森林的黎明插畫"><defs><linearGradient id="dawn" x2="0" y2="1"><stop stop-color="#253b3a"/><stop offset=".65" stop-color="#9a9b88"/><stop offset="1" stop-color="#d1c8ad"/></linearGradient></defs><rect width="900" height="420" fill="url(#dawn)"/><circle cx="670" cy="105" r="55" fill="#d9d3b9" opacity=".72"/><path d="M0 300 Q170 230 330 305 T620 290 T900 270 V420 H0Z" fill="#17231f"/><path d="M0 0 L140 0 215 420 0 420 M900 0 H770 L690 420 H900" fill="#0a1211"/><g fill="#0b1512"><path d="M75 0h35l-8 420H35z M180 0h25l-5 420h-35z M710 0h34l20 420h-58z M820 0h28l28 420h-60z"/><path d="M45 85L0 20 110 120 160 40 125 160z M760 90L900 10 800 150 710 55 740 170z"/></g><path d="M340 420 Q410 315 470 285 Q520 320 590 420" fill="#d2d0bd" opacity=".45"/><g fill="#101715"><circle cx="454" cy="268" r="13"/><path d="M443 282h23l12 72h-48z M445 345l-14 75h12l20-66 20 66h12l-14-75z"/></g><text x="40" y="385" fill="#e2dfd1" opacity=".65" font-size="17" letter-spacing="7">THE FOREST FALLS SILENT</text></svg>`;
+if(key==='bring')return `<svg ${common} aria-label="把故事帶回現實世界的插畫"><defs><linearGradient id="room" x2="0" y2="1"><stop stop-color="#7b8580"/><stop offset="1" stop-color="#202a28"/></linearGradient></defs><rect width="900" height="420" fill="url(#room)"/><rect x="70" y="35" width="310" height="260" fill="#172421" stroke="#c5b995" stroke-width="8"/><path d="M90 270V70h270v200" fill="#aab4aa" opacity=".17"/><path d="M225 70v200M90 170h270" stroke="#c5b995" stroke-width="5" opacity=".55"/><rect x="420" y="265" width="420" height="30" fill="#453a2d"/><path d="M465 295v110h20V295 M790 295v110h20V295" fill="#302a22"/><g transform="translate(500 110) rotate(-7)"><rect width="235" height="165" rx="3" fill="#c9bea2" stroke="#6f6754" stroke-width="5"/><path d="M20 35h190M20 57h160M20 82h180M20 107h145" stroke="#554f40" stroke-width="4" opacity=".6"/><text x="22" y="145" fill="#554b3b" font-size="17" letter-spacing="3">T. ALMSTEN</text></g><path d="M0 390H900" stroke="#b4a98d" stroke-width="2" opacity=".35"/><text x="40" y="385" fill="#e4dfd2" opacity=".7" font-size="17" letter-spacing="7">A STORY BROUGHT BACK</text></svg>`;
+return `<svg ${common} aria-label="踏入年行的黑暗森林插畫"><defs><radialGradient id="void"><stop stop-color="#27302b"/><stop offset=".7" stop-color="#090d0d"/><stop offset="1" stop-color="#020404"/></radialGradient></defs><rect width="900" height="420" fill="url(#void)"/><path d="M0 0h160l90 420H0z M900 0H740L650 420h250z" fill="#030706"/><g fill="#0b1411"><path d="M95 0h45l35 420H70z M230 0h28l20 420h-50z M650 0h30l-18 420h-50z M790 0h45l-45 420h-45z"/><path d="M90 80L0 0 130 130 200 20 155 160z M800 90L900 0 770 140 710 35 745 170z"/></g><path d="M310 420L405 245 495 245 590 420" fill="#141d19" stroke="#4a5145" stroke-width="3"/><g class="cg-stalker"><path d="M355 280Q340 130 450 85Q560 130 545 280L590 420H310Z" fill="#020303"/><ellipse cx="414" cy="200" rx="13" ry="5" fill="#d4c7a0"/><ellipse cx="486" cy="200" rx="13" ry="5" fill="#d4c7a0"/><path d="M420 246q30 18 60 0" fill="none" stroke="#6d7565" stroke-width="3"/></g><g fill="#c5b78d" opacity=".7"><circle cx="180" cy="115" r="2"/><circle cx="720" cy="165" r="2"/><circle cx="270" cy="290" r="1.5"/><circle cx="640" cy="75" r="2"/></g><text x="40" y="385" fill="#d8d0bc" opacity=".7" font-size="17" letter-spacing="7">THE WALK HAS NOT ENDED</text></svg>`;
+}
+function renderEndingResult(){
+  const e=endingText[state.ending];if(!e)return;
+  $('ending-choices').classList.add('hidden');$('ending-result').classList.remove('hidden');
+  $('ending-result').innerHTML=`<div class="eyebrow">THE END / YOUR CHOICE</div><div class="ending-cg cg-${state.ending}">${endingArt(state.ending)}</div><h2>${e.title}</h2><div class="ending-prose">${e.text.split('\n\n').map(t=>`<p>${t}</p>`).join('')}</div><p class="small muted ending-canon">Daniel 的既定結局不因玩家選擇而改變：Stina 死於 Daniel 之手；Daniel 於 1895 年 1 月 20 日遭到處決。</p><button id="again">重新開始</button> <button id="back-menu">回到主選單</button>`;
+  $('again').onclick=()=>{if(confirm('要結束這次旅程並開始新的 Year Walk 嗎？'))reset()};$('back-menu').onclick=()=>go('home');
+  if(state.ending==='enter'){setTimeout(()=>{$('ending-result').classList.add('jumpscare')},1100);setTimeout(()=>{$('ending-result').classList.remove('jumpscare')},1900)}
+}
+document.querySelectorAll('[data-ending]').forEach(b=>b.onclick=()=>{state.ending=b.dataset.ending;save();renderEndingResult()});
+function reset(){Object.assign(state,{intro:false,places:[],creatures:[],diaries:[],diaryNote:false,boxSelections:['','','','',''],boxOpened:false,objectsViewed:[],clues:[],ending:null});try{localStorage.removeItem('yearwalk-new-save-v6')}catch(e){}document.querySelectorAll('[data-place]').forEach(b=>b.classList.remove('done'));document.querySelectorAll('[data-slot]').forEach((s,i)=>{s.value='';$('symbol-'+i).textContent='？'});$('box-contents').classList.add('hidden');$('puzzle-panel').classList.remove('hidden');$('woodbox').classList.remove('open');$('object-view').classList.remove('show');$('diary-code').value='';$('diary-code-message').textContent='';$('diary-hidden-note').classList.add('hidden');$('ending-result').classList.add('hidden');$('ending-choices').classList.remove('hidden');$('place-detail').innerHTML='<div class="eyebrow">UNEXPLORED</div><h3>選擇一處地點</h3><p>地圖上的每一處都留下了不同的聲音。走近一些。</p>';renderCreatures();renderProgress();updateLocks();go('home');toast('所有痕跡都已被雪覆蓋。')}
+$('reset').onclick=()=>{if(confirm('要清除所有探索紀錄並重新開始嗎？'))reset()};
+function load(){try{const raw=localStorage.getItem('yearwalk-new-save-v6');if(raw){const saved=JSON.parse(raw);Object.assign(state,saved);state.places=Array.isArray(state.places)?state.places:[];state.diaries=Array.isArray(state.diaries)?state.diaries:[];state.objectsViewed=Array.isArray(state.objectsViewed)?state.objectsViewed:[];state.boxSelections=Array.isArray(state.boxSelections)&&state.boxSelections.length===5?state.boxSelections:['','','','',''];}}catch(e){}if(state.boxOpened){$('woodbox').classList.add('open');$('box-contents').classList.remove('hidden');$('puzzle-panel').classList.add('hidden')}state.boxSelections.forEach((v,i)=>{const el=document.querySelector(`[data-slot="${i}"]`);if(el){el.value=v;$('symbol-'+i).textContent=v||'？'}});document.querySelectorAll('[data-place]').forEach(b=>b.classList.toggle('done',state.places.includes(b.dataset.place)));renderCreatures();renderProgress();updateLocks();$('map-status').innerHTML=state.places.map(k=>`<span>${places[k].name} ✓</span>`).join('');if(state.ending)renderEndingResult()}
+
+
+function renderJournal(){const ulp=$('journal-places'),uld=$('journal-dates'),ulm=$('journal-marks'),ulu=$('journal-unlocks');if(!ulp)return;const placeKeys=clueRoute;ulp.innerHTML=placeKeys.map(k=>`<li class="${state.places.includes(k)?'':'journal-hidden'}">${state.places.includes(k)?'✧ '+places[k].name+'：'+places[k].clue:'？？？　尚未抵達'}</li>`).join('')+`<li class="${state.places.includes('box')?'':'journal-hidden'}">${state.places.includes('box')?'✧ 木盒所在處：'+places.box.clue:'？？？　石台尚未顯現'}</li>`;const dateRows=diary.filter(d=>d.place).map(d=>`<li class="${state.diaries.includes(d.date)?'':'journal-hidden'}">${state.diaries.includes(d.date)?'✧ '+d.date+'：'+d.title:'？？？　未讀取的日期'}</li>`);uld.innerHTML=dateRows.join('');const markRows=route.filter(k=>places[k].mark).map(k=>`<li class="${state.places.includes(k)?'':'journal-hidden'}">${state.places.includes(k)?'✧ '+places[k].name+'：'+places[k].mark:'？？？　未發現刻痕'}</li>`);ulm.innerHTML=markRows.join('');const unlocks=[];if(locationsComplete())unlocks.push('石台與木盒入口已顯現');if(cluesComplete())unlocks.push('木盒符號謎題已解鎖');if(state.boxOpened)unlocks.push('木盒已開啟');if(fateComplete())unlocks.push('命運的三條路已顯現');ulu.innerHTML=unlocks.length?unlocks.map(x=>`<li>✧ ${x}</li>`).join(''):'<li class="journal-hidden">尚無已解鎖的資訊</li>';const count=state.places.length+datedDiaryCount();$('journal-progress-bar').style.width=Math.min(100,Math.round(count/12*100))+'%';$('journal-progress-text').textContent=`地點 ${state.places.length}/7 · 日記日期 ${datedDiaryCount()}/5 · 刻痕 ${route.filter(k=>places[k].mark&&state.places.includes(k)).length}/5`;}
+function toggleJournal(force){const open=typeof force==='boolean'?force:!$('journal-drawer').classList.contains('open');$('journal-drawer').classList.toggle('open',open);$('journal-drawer').setAttribute('aria-hidden',String(!open));$('journal-toggle').setAttribute('aria-expanded',String(open));$('journal-toggle').setAttribute('aria-label',open?'關閉線索日誌':'開啟線索日誌')}
+$('journal-toggle').onclick=()=>toggleJournal();$('journal-close').onclick=()=>toggleJournal(false);
+
+load();updateLocks();renderLedger();
+let audio=null,soundOn=false,forestNodes=[];
+function startForestSound(){
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)throw new Error('Web Audio unavailable');
+  if(!audio){
+    audio=new AC();
+    const master=audio.createGain();master.gain.value=.42;master.connect(audio.destination);forestNodes.push(master);
+    // Wind: filtered, looping noise with a slow breathing swell.
+    const buffer=audio.createBuffer(1,audio.sampleRate*4,audio.sampleRate),data=buffer.getChannelData(0);
+    for(let i=0;i<data.length;i++)data[i]=(Math.random()*2-1)*.55;
+    const wind=audio.createBufferSource();wind.buffer=buffer;wind.loop=true;
+    const windFilter=audio.createBiquadFilter();windFilter.type='lowpass';windFilter.frequency.value=430;
+    const windGain=audio.createGain();windGain.gain.value=.12;
+    const windLfo=audio.createOscillator();const windDepth=audio.createGain();windLfo.frequency.value=.09;windDepth.gain.value=.055;
+    windLfo.connect(windDepth);windDepth.connect(windGain.gain);wind.connect(windFilter);windFilter.connect(windGain);windGain.connect(master);wind.start();windLfo.start();
+    // Distant winter drone.
+    const drone=audio.createOscillator(),droneGain=audio.createGain(),droneFilter=audio.createBiquadFilter();
+    drone.type='sine';drone.frequency.value=55;droneFilter.type='lowpass';droneFilter.frequency.value=130;droneGain.gain.value=.045;
+    drone.connect(droneFilter);droneFilter.connect(droneGain);droneGain.connect(master);drone.start();
+    // Sparse twig / ice ticks made from short filtered noise bursts.
+    function tick(){
+      if(!soundOn||!audio)return;
+      const n=audio.createBufferSource(),b=audio.createBuffer(1,Math.floor(audio.sampleRate*.12),audio.sampleRate),a=b.getChannelData(0);
+      for(let i=0;i<a.length;i++)a[i]=(Math.random()*2-1)*(1-i/a.length);
+      n.buffer=b;const f=audio.createBiquadFilter();f.type='highpass';f.frequency.value=1700+Math.random()*1300;
+      const g=audio.createGain();g.gain.setValueAtTime(.0001,audio.currentTime);g.gain.exponentialRampToValueAtTime(.055,audio.currentTime+.012);g.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+.11);
+      n.connect(f);f.connect(g);g.connect(master);n.start();
+      window.setTimeout(tick,1800+Math.random()*4200);
+    }
+    forestNodes.push(wind,windLfo,drone);audio.__master=master;audio.__tick=tick;
+  }
+  if(audio.state==='suspended')audio.resume();
+}
+async function tryStartSound(){try{if(soundOn)return;startForestSound();soundOn=true;if(audio&&audio.__master)audio.__master.gain.setTargetAtTime(.34,audio.currentTime,.8);if(audio&&audio.__tick)audio.__tick()}catch(e){/* Audio is optional; exploration remains fully usable. */}}
+window.addEventListener('pointerdown',tryStartSound,{once:true,passive:true});window.addEventListener('keydown',tryStartSound,{once:true});document.addEventListener('visibilitychange',()=>{if(!document.hidden&&audio&&audio.state==='suspended')audio.resume().catch(()=>{})});
+
+// Locally rendered first-person forest: layered trunks, drifting snow and forward-motion parallax.
+(function forestCanvas(){const c=$('forest-view');if(!c)return;const ctx=c.getContext('2d');let w=0,h=0,t=0,walking=0,last=performance.now();const flakes=Array.from({length:100},()=>({x:Math.random(),y:Math.random(),r:.5+Math.random()*2.2,v:.12+Math.random()*.45,phase:Math.random()*6}));function resize(){const r=c.getBoundingClientRect();w=c.width=Math.max(1,Math.floor(r.width*devicePixelRatio));h=c.height=Math.max(1,Math.floor(r.height*devicePixelRatio));ctx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0);w=r.width;h=r.height}window.addEventListener('resize',resize);resize();window.addEventListener('keydown',()=>{walking=1});document.addEventListener('click',e=>{if(e.target.closest('[data-place],#walk-next'))walking=1});function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;t+=dt;walking=Math.max(0,walking-dt*1.4);ctx.clearRect(0,0,w,h);const sway=Math.sin(t*2.4)*walking*8;const grad=ctx.createLinearGradient(0,0,0,h);grad.addColorStop(0,'#101a19');grad.addColorStop(.55,'#26352e');grad.addColorStop(1,'#aeb9ad');ctx.fillStyle=grad;ctx.fillRect(0,0,w,h);ctx.fillStyle='#d6ded2';ctx.globalAlpha=.12;ctx.beginPath();ctx.ellipse(w*.52,h*.68,w*.32,h*.14,0,0,Math.PI*2);ctx.fill();ctx.globalAlpha=1;for(let layer=0;layer<3;layer++){const base=layer===0?0.14:layer===1?.27:.43;const count=layer===0?13:layer===1?9:6;for(let i=0;i<count;i++){const x=(i/(count-1))*w+sway*(layer+1)+Math.sin(t*.22+i)*8;const height=h*(base+.1+(i%3)*.07);const thick=(layer+1)*5+(i%3)*3;ctx.fillStyle=layer===0?'#08100f':layer===1?'#111d19':'#1b2922';ctx.beginPath();ctx.moveTo(x-thick, h*.78);ctx.lineTo(x-thick*.55,h-height);ctx.lineTo(x+thick*.55,h-height);ctx.lineTo(x+thick,h*.78);ctx.closePath();ctx.fill();ctx.strokeStyle='#526052';ctx.globalAlpha=.22;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(x,h*.72);ctx.lineTo(x-thick*2,h*.72-height*.28);ctx.moveTo(x,h*.64);ctx.lineTo(x+thick*2,h*.64-height*.24);ctx.stroke();ctx.globalAlpha=1;}}ctx.fillStyle='#dce5dc';ctx.globalAlpha=.22;ctx.beginPath();ctx.moveTo(w*.42,h);ctx.lineTo(w*.48,h*.61);ctx.lineTo(w*.54,h*.61);ctx.lineTo(w*.62,h);ctx.fill();ctx.globalAlpha=1;for(const f of flakes){f.y+=f.v*dt*(walking?2.8:1);f.x+=Math.sin(t+f.phase)*dt*.025;if(f.y>1){f.y=0;f.x=Math.random()}ctx.fillStyle='#f0f3ec';ctx.globalAlpha=.25+f.r*.16;ctx.beginPath();ctx.arc(f.x*w,f.y*h,f.r,0,Math.PI*2);ctx.fill()}ctx.globalAlpha=1;const fog=ctx.createRadialGradient(w*.5,h*.55,10,w*.5,h*.55,w*.7);fog.addColorStop(0,'#c7d2c522');fog.addColorStop(1,'#d9e2dc00');ctx.fillStyle=fog;ctx.fillRect(0,0,w,h);requestAnimationFrame(frame)}requestAnimationFrame(frame)})();
+})();
+</script>
+</body>
+</html>
